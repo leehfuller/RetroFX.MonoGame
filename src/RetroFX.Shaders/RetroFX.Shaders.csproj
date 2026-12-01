@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><PackageLicenseExpression>MIT AND MPL-2.0</PackageLicenseExpression></PropertyGroup><ItemGroup><ProjectReference Include="../RetroFX.Core/RetroFX.Core.csproj" /><None Include="PostProcessSettings.cs" Pack="true" PackagePath="src/RetroFX.Shaders/" /></ItemGroup></Project>

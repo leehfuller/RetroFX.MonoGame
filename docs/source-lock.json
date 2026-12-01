@@ -1,0 +1,44 @@
+[
+  {
+    "name": "pixelfx",
+    "url": "https://github.com/patch-gg/pixelfx",
+    "license": "MIT",
+    "language": "JavaScript",
+    "commit": "5294518ce7c72e48b6100a744596e0acf57f2826"
+  },
+  {
+    "name": "spritefx",
+    "url": "https://github.com/HoangLong256/spritefx",
+    "license": "MIT",
+    "language": "Python",
+    "commit": "e5867cc05f6e1dc6207b8e1c3c65cef75e6ba51a"
+  },
+  {
+    "name": "pixel-vfx-codex",
+    "url": "https://github.com/888wing/pixel-vfx-codex",
+    "license": "MIT",
+    "language": "JavaScript",
+    "commit": "7636ee640563ecdb018e3afb6e8a92f260e4f4bc"
+  },
+  {
+    "name": "ember",
+    "url": "https://github.com/MonoGame-Extended/Ember",
+    "license": "MIT",
+    "language": "C#",
+    "commit": "310192c44c84798eedb7b0d5e3f059fbcbe0c606"
+  },
+  {
+    "name": "tilengine",
+    "url": "https://github.com/megamarc/Tilengine",
+    "license": "MPL-2.0",
+    "language": "C",
+    "commit": "79895a48f0e316e2ba9086e8726d875efa315f6e"
+  },
+  {
+    "name": "vesperafx",
+    "url": "https://github.com/devkcud/VesperaFX",
+    "license": "MPL-2.0",
+    "language": "Godot shader",
+    "commit": "048e40611f5d710f653130c68c5613a164f6f564"
+  }
+]

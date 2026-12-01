@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "effectId": "particles/fire",
+  "seed": 1234,
+  "scale": 1,
+  "loop": true,
+  "parameters": { "rate": 1, "velocity": 1, "size": 1 }
+}

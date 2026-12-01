@@ -1,0 +1,10 @@
+# Standard MGCB equivalent for teams using the MonoGame content pipeline.
+/outputDir:bin/$(Platform)
+/intermediateDir:obj/$(Platform)
+/platform:DesktopGL
+/profile:Reach
+/compress:False
+#begin PostProcess.fx
+/importer:EffectImporter
+/processor:EffectProcessor
+/build:PostProcess.fx

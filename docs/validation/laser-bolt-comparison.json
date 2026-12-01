@@ -1,0 +1,38 @@
+[
+  {
+    "time": 0,
+    "colorMismatches": 0,
+    "lightMismatches": 0,
+    "totalPixels": 4096
+  },
+  {
+    "time": 0.05,
+    "colorMismatches": 0,
+    "lightMismatches": 0,
+    "totalPixels": 4096
+  },
+  {
+    "time": 0.1,
+    "colorMismatches": 0,
+    "lightMismatches": 0,
+    "totalPixels": 4096
+  },
+  {
+    "time": 0.2,
+    "colorMismatches": 0,
+    "lightMismatches": 0,
+    "totalPixels": 4096
+  },
+  {
+    "time": 0.35,
+    "colorMismatches": 0,
+    "lightMismatches": 0,
+    "totalPixels": 4096
+  },
+  {
+    "time": 0.49,
+    "colorMismatches": 0,
+    "lightMismatches": 0,
+    "totalPixels": 4096
+  }
+]

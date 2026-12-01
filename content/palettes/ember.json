@@ -1,0 +1,5 @@
+{
+  "name": "RetroFX ember",
+  "colors": ["#1f0b10", "#4a1118", "#8c1d1c", "#cc3a1a", "#f2701f", "#ffae35", "#ffe27a", "#fff8d6"],
+  "source": "PixelFX color.js, MIT"
+}

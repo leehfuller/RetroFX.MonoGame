@@ -1,0 +1,11 @@
+using System.Diagnostics;
+using RetroFX;
+using RetroFX.Presets;
+var registry = BuiltInCatalog.Create();
+var effects = Enumerable.Range(0, 100).Select(i => registry.Get("particles/fire").Create(new() { Seed = (uint)i })).ToArray();
+for (int i = 0; i < 120; i++) foreach (var e in effects) e.Update(1.0 / 120);
+long before = GC.GetAllocatedBytesForCurrentThread(); var clock = Stopwatch.StartNew();
+for (int i = 0; i < 240; i++) foreach (var e in effects) e.Update(1.0 / 120);
+clock.Stop(); long allocated = GC.GetAllocatedBytesForCurrentThread() - before;
+Console.WriteLine($"100 emitters, 240 fixed ticks; particles={effects.Sum(e => e.ParticleCount)}; total={clock.Elapsed.TotalMilliseconds:F2}ms; per tick={clock.Elapsed.TotalMilliseconds / 240:F3}ms; managed allocation={allocated}B; {System.Runtime.InteropServices.RuntimeInformation.OSDescription}; {System.Runtime.InteropServices.RuntimeInformation.FrameworkDescription}");
+foreach (var e in effects) e.Dispose();

@@ -1,0 +1,11 @@
+**/bin/
+**/obj/
+.dotnet/
+.nuget/
+external/
+artifacts/
+.vs/
+exports/
+.cli/
+.tools/
+workbench-favorites.json
