@@ -1,5 +1,11 @@
 # Implementation report — 2026-11-30
 
+## Visual Studio SDK fix — 2026-12-01
+
+The previous SDK pin was discoverable only through the local CLI helper, leaving Visual Studio unable to resolve it. `global.json` now explicitly searches `.dotnet` and then the host installation, accepts stable .NET 10 feature bands from 10.0.100 onward, and keeps the projects targeting net10.0. This uses the documented [SDK search-path configuration](https://learn.microsoft.com/en-us/dotnet/core/tools/global-json#paths).
+
+Verified using Visual Studio 2026 Professional 18.12's own MSBuild.exe, without sourcing scripts/env.ps1: all 22 solution projects restored and built successfully in Debug, with no reported warnings/errors. The standard system `dotnet` host also resolved the workspace-local 10.0.404 SDK. All 78 tests passed. Logs: artifacts/visual-studio-build.log and artifacts/visual-studio-tests.log. Reopen an already loaded solution to refresh Visual Studio's SDK evaluation.
+
 **Partial implementation; full prompt acceptance has not been met.**
 
 The solution contains 11 runtime modules, four tools, five runnable MonoGame samples, a native test harness and CPU benchmark: 22 projects. .NET 10 / MonoGame DesktopGL 3.8.6.1. Release builds passed with zero warnings/errors. Local packages are in artifacts/packages; no remote publication occurred.

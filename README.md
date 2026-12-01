@@ -16,6 +16,12 @@ dotnet run --project tools/RetroFX.Workbench
 
 A workspace-local .NET 10 SDK is installed on this machine. Helper scripts select it automatically. To use it directly, first run `. ./scripts/env.ps1`.
 
+### Visual Studio
+
+Open `RetroFX.MonoGame.sln` in Visual Studio 2026 or newer. Set **RetroFX.Workbench** as the startup project, then build/run. `global.json` searches the repository's `.dotnet` SDK installation first and the normal host installation second, allowing stable .NET 10 SDK feature bands from 10.0.100 onward. No special launch environment is needed in Visual Studio. The projects still target `net10.0`.
+
+If the solution was already open when SDK settings changed, close and reopen it to refresh project evaluation. On another machine, install the .NET 10 SDK globally or into `.dotnet`; Visual Studio 2022 cannot build this .NET 10 solution.
+
 The rig includes catalog search, category/source filters, favorites, playback, pause, single-step, restart, looping, scrubbing, speed, pixel/smooth sampling, three render resolutions, palettes, particle parameters, raster/shader controls, simultaneous instances, PNG frames, JSON presets, sprite sheets, light maps and diagnostics. See [the workbench guide](docs/WORKBENCH_GUIDE.md).
 
 ## Build and verify

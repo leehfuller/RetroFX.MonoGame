@@ -1,6 +1,9 @@
 {
   "sdk": {
-    "version": "10.0.404",
-    "rollForward": "latestFeature"
+    "version": "10.0.100",
+    "rollForward": "latestFeature",
+    "allowPrerelease": false,
+    "paths": [ ".dotnet", "$host$" ],
+    "errorMessage": "RetroFX requires a .NET 10 SDK. Install it system-wide or into the repository's .dotnet folder. Use Visual Studio 2026 or newer."
   }
 }
